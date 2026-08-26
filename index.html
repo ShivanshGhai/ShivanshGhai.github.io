@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shivansh Ghai — Data Science student focused on machine learning, analytics, statistical computing, SQL, and applied AI." />
+  <title>Shivansh Ghai | Data Science Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="#top">SG</a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-cta" href="Shivansh_Ghai_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <p class="eyebrow">DATA SCIENCE · MACHINE LEARNING · ANALYTICS</p>
+      <h1>Hi, I’m <span>Shivansh Ghai.</span></h1>
+      <p class="hero-copy">
+        I’m a Data Science student at Simon Fraser University building reproducible
+        machine-learning, statistical-computing, and data-backed applications.
+      </p>
+
+      <div class="hero-actions">
+        <a class="button primary" href="#projects">View Projects</a>
+        <a class="button secondary" href="Shivansh_Ghai_Resume.pdf" target="_blank" rel="noopener">View Resume</a>
+      </div>
+
+      <div class="hero-links">
+        <a href="https://github.com/ShivanshGhai" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/shivansh-ghai" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </section>
+
+    <section id="about" class="section container">
+      <div class="section-heading">
+        <p class="eyebrow">ABOUT</p>
+        <h2>Turning data into useful, testable systems.</h2>
+      </div>
+      <div class="about-grid">
+        <p>
+          My work spans Python and R machine learning, statistical modeling,
+          relational databases, and software development. I enjoy projects where
+          the analysis is not only accurate, but reproducible, validated, and easy
+          for someone else to understand.
+        </p>
+        <p>
+          I’m currently strengthening my Python and SQL foundations while expanding
+          into modern applied AI, including retrieval-augmented generation,
+          AI workflows, and agent-based systems.
+        </p>
+      </div>
+    </section>
+
+    <section id="projects" class="section container">
+      <div class="section-heading">
+        <p class="eyebrow">FEATURED WORK</p>
+        <h2>Projects</h2>
+        <p>Four projects showing different sides of my data science and engineering experience.</p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card featured">
+          <div class="project-topline">
+            <span class="project-number">01</span>
+            <span class="project-type">Flagship · Python / ML</span>
+          </div>
+          <h3>World Cup Player Similarity Analysis</h3>
+          <p>
+            Built a reproducible player-similarity pipeline from 5,359 player-match
+            records, creating 1,036 tournament profiles and comparing 764 eligible
+            players using position-specific standardized nearest neighbors.
+          </p>
+          <p class="project-result">
+            Validated similarity quality across 2,594 leave-one-match-out comparisons
+            and tested sensitivity across multiple eligibility thresholds.
+          </p>
+          <div class="tags">
+            <span>Python</span><span>pandas</span><span>NumPy</span>
+            <span>scikit-learn</span><span>Matplotlib</span>
+          </div>
+          <a class="project-link" href="https://github.com/ShivanshGhai/world-cup-player-similarity" target="_blank" rel="noopener">View repository ↗</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-topline">
+            <span class="project-number">02</span>
+            <span class="project-type">Modeling · Ensemble ML</span>
+          </div>
+          <h3>Predictive Modeling with Random Forests</h3>
+          <p>
+            Benchmarked 10 regression and ensemble approaches on 20,000 observations
+            and 19 predictors using cross-validation and out-of-bag evaluation.
+          </p>
+          <p class="project-result">
+            Selected a tuned 1,500-tree random forest and documented model selection,
+            tuning, predictor importance, and final prediction generation.
+          </p>
+          <div class="tags">
+            <span>R</span><span>Random Forest</span><span>caret</span>
+            <span>Cross-validation</span><span>Quarto</span>
+          </div>
+          <a class="project-link" href="https://github.com/ShivanshGhai/predictive-modeling-random-forest" target="_blank" rel="noopener">View repository ↗</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-topline">
+            <span class="project-number">03</span>
+            <span class="project-type">Statistical Computing</span>
+          </div>
+          <h3>MARS R Package</h3>
+          <p>
+            Implemented Multivariate Adaptive Regression Splines with forward basis
+            construction and backward pruning, exposed through standard R workflows.
+          </p>
+          <p class="project-result">
+            Integrated a C++ hinge function through Rcpp and added prediction,
+            summaries, visualization, ANOVA, tests, and reproducible documentation.
+          </p>
+          <div class="tags">
+            <span>R</span><span>C++</span><span>Rcpp</span>
+            <span>testthat</span><span>Statistical Learning</span>
+          </div>
+          <a class="project-link" href="https://github.com/ShivanshGhai/mars-r-package" target="_blank" rel="noopener">View repository ↗</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-topline">
+            <span class="project-number">04</span>
+            <span class="project-type">SQL · Full Stack</span>
+          </div>
+          <h3>Ashtakoota — Data-Backed Matching Application</h3>
+          <p>
+            Worked on the database implementation and testing for a full-stack
+            matching application with profiles, compatibility scores, messaging,
+            reporting, and moderation workflows.
+          </p>
+          <p class="project-result">
+            Used MySQL with Node.js and Express in a larger team project and validated
+            core compatibility, security, upload, and notification behavior.
+          </p>
+          <div class="tags">
+            <span>MySQL</span><span>JavaScript</span><span>Node.js</span>
+            <span>Express</span><span>Testing</span>
+          </div>
+          <a class="project-link" href="https://github.com/ShivanshGhai/Ashtakoota" target="_blank" rel="noopener">View repository ↗</a>
+        </article>
+      </div>
+
+      <div class="future-card">
+        <div>
+          <p class="eyebrow">CURRENTLY BUILDING TOWARD</p>
+          <h3>Applied AI / RAG Project</h3>
+          <p>
+            Next: a Python-based retrieval-augmented generation project focused on
+            document retrieval, grounded answers, evaluation, and deployable architecture.
+          </p>
+        </div>
+        <span class="status">In progress</span>
+      </div>
+    </section>
+
+    <section id="skills" class="section container">
+      <div class="section-heading">
+        <p class="eyebrow">TOOLKIT</p>
+        <h2>Skills</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Languages</h3>
+          <p>Python · R · SQL · C++ · JavaScript</p>
+        </div>
+        <div class="skill-group">
+          <h3>Data & ML</h3>
+          <p>pandas · NumPy · scikit-learn · Matplotlib · caret · randomForest · glmnet · gbm</p>
+        </div>
+        <div class="skill-group">
+          <h3>Engineering</h3>
+          <p>MySQL · Git · GitHub · Node.js · Express · Rcpp · testthat</p>
+        </div>
+        <div class="skill-group">
+          <h3>Reporting</h3>
+          <p>Quarto · LaTeX · ggplot2 · reproducible analysis · model evaluation</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section container">
+      <p class="eyebrow">CONTACT</p>
+      <h2>Let’s connect.</h2>
+      <p>
+        I’m interested in internship and early-career opportunities across data science,
+        analytics, machine learning, and applied AI.
+      </p>
+      <div class="contact-actions">
+        <a class="button primary" href="mailto:Sga169@sfu.ca">Email Me</a>
+        <a class="button secondary" href="https://github.com/ShivanshGhai" target="_blank" rel="noopener">GitHub</a>
+        <a class="button secondary" href="https://www.linkedin.com/in/shivansh-ghai" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Shivansh Ghai</p>
+      <p>Built with HTML, CSS & JavaScript · Hosted on GitHub Pages</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
